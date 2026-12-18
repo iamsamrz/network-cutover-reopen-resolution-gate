@@ -37,4 +37,6 @@ Valid runs write `resolution.md` and `verdict.json` to a new folder. Exit 0 mean
 
 Run unit tests with `python3 -m unittest discover -s tests -v`. CI runs Python 3.9 and 3.14, regenerates the two-site replay, and uploads its reports.
 
+CI also enforces 95% combined line and branch coverage for the resolution CLI. To measure it locally with Python 3.14, install `coverage==7.15.4`, run `python -m coverage run --branch --source=resolution -m unittest discover -s tests -v`, then run `python -m coverage report -m --precision=2`.
+
 [Changelog](CHANGELOG.md)
